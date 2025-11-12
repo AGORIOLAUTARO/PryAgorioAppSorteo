@@ -6,6 +6,11 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>pngtree-colourful-letters-abc-educate-png-image_9240808.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="pngtree-colourful-letters-abc-educate-png-image_9240808.ico" />
+  </ItemGroup>
 
 </Project>
